@@ -1,0 +1,22 @@
+# Node
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Build
+dist
+build
+
+# IDE
+.vscode
+.idea
+
+# Python venv
+.venv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local env files
+*.env
